@@ -1,0 +1,57 @@
+# === Directorios de Construcción (Build Tree) ===
+# Se recomienda encarecidamente el uso de compilación fuera de la fuente [2, 3].
+build/
+build_debug/
+build_release/
+bin/
+lib/
+
+# === Archivos generados por CMake ===
+# Estos archivos son específicos de cada configuración y máquina [1, 4].
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+cmake_install.cmake
+install_manifest.txt
+Makefile
+CTestTestfile.cmake
+CPackConfig.cmake
+
+# === Binarios y Objetos ===
+# Archivos de código máquina producidos por el compilador y enlazador [5, 6].
+*.o
+*.obj
+*.so
+*.a
+*.lib
+*.dll
+*.exe
+*.dylib
+
+# === Herramientas de Análisis y Depuración ===
+# Archivos temporales de GDB y reportes de cobertura/memoria [7, 8].
+.gdb_history
+*.gcno
+*.gcda
+*.info
+coverage/
+valgrind.log
+MemoryCheck.xml
+
+# === IDEs y Editores ===
+# Configuraciones locales de Visual Studio, VS Code o CLion [1, 9].
+.vs/
+.vscode/
+.idea/
+*.sln
+*.vcxproj
+*.user
+
+# === Documentación Generada ===
+# Los manuales producidos por Doxygen no deben versionarse [10].
+docs/html/
+docs/latex/
+
+# === Archivos del Sistema ===
+.DS_Store
+Thumbs.db

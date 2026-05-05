@@ -1,0 +1,19 @@
+<?xml version="1.0" ?>
+<STATES>
+    <PAUSE>
+        <TEXTURES>
+            <!-- Define las imágenes para los botones de pausa -->
+            <texture filename="assets/imgs/resume.png" ID="resumebutton"/>
+            <texture filename="assets/imgs/main.png" ID="mainbutton"/>
+        </TEXTURES>
+        <OBJECTS>
+            <!-- Botón para volver al menú principal -->
+            <object type="MenuButton" x="200" y="100" width="200" height="80" 
+                    textureID="mainbutton" numFrames="0" callbackID="1"/>
+            
+            <!-- Botón para reanudar el juego -->
+            <object type="MenuButton" x="200" y="300" width="200" height="80" 
+                    textureID="resumebutton" numFrames="0" callbackID="2"/>
+        </OBJECTS>
+    </PAUSE>
+</STATES>
